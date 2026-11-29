@@ -4,13 +4,17 @@ description: Use when operating engine-cli to inspect, back up, restore, or modi
 author: alexgorbatchev
 metadata:
   created_on: 2026-10-14 16:50
-  last_modified: 2026-11-22 14:18
+  last_modified: 2026-11-29 09:56
   status: current
 ---
 
 Use `AGENT=1 engine-cli` for compact key-value output and bullet trees. Resolve the collection directory and inspect it before selecting a mutation. Keep automatic safety snapshots enabled for writes.
 
 Read [setup](references/setup.md) for runtime requirements, global flags, output, errors, duration units, and backup safety. Read [library](references/library.md) for verification, sync, backups, restoration, and pruning. Read [playlists](references/playlists.md) for hierarchy and memberships. Read [tracks](references/tracks.md) for audio import, removal, movement, relocation, and artwork. Read [completion](references/completion.md) for shell scripts. Read [help](references/help.md) for every generated help query path.
+
+## Install the skill
+
+Run `engine-cli skill install <dir>` to fetch the configured skill and its companion files using Git. It creates missing parent directories, rejects an existing `<dir>/engine-cli`, and prints `installed: <path>` on success. Run `engine-cli help skill install` for argument help.
 
 ## Workflow
 

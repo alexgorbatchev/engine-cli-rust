@@ -6,6 +6,7 @@ use std::path::PathBuf;
 
 pub fn help_options() -> HelpOptions {
     HelpOptions {
+        disable_completion: true,
         skill: Some(
             cli_command_kit::SkillSource::new("alexgorbatchev/engine-cli", "main")
                 .expect("the fixed skill source names a GitHub repository"),
