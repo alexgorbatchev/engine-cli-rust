@@ -31,7 +31,7 @@ Native Rust command-line consumer of the internal Engine DJ collection package a
 - Preserve subject-first commands, compact AGENT output, raw version bytes, and once-only runtime error reporting. Argument-only validation occurs in Clap before collection access.
 - Generate shell completions through clap_complete into memory, then write the resulting script fallibly. Fish's generator in 4.6.11 internally expects successful writes despite its try_generate API; caller output failures must remain returned errors.
 - Maintain `skills/engine-cli/SKILL.md` and its references in the same change as command, argument, flag, default, environment, output, or side-effect changes; update last_modified and test against the live command tree.
-- Always change a corresponding test file when runtime results change and retain at least 90% line coverage (scripts excluded). Prove behavioral tests fail with the implementation temporarily disabled, restore it, and rerun them.
+- For executable behavior changes, add or update meaningful behavioral tests and apply the coverage scope and metrics in the `programming` skill. Prove behavioral tests fail with the implementation temporarily disabled, restore it, and rerun them.
 - Keep task history and progress outside agent instructions; update standing rules in place. Never publish releases, tags, packages, or production deployments without explicit authorization.
 
 ## Technical provenance
